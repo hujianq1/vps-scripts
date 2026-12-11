@@ -1,11 +1,11 @@
 #!/bin/bash
 # ============================================================
-#  SG 自主版一键安装: sing-box + VPN Gate 家宽隧道 (不依赖悉尼)
-#  架构: 设备 --vless+Reality(8443/tcp) 或 tuic(2443/udp)--> SG
-#        --> SG 本机 OpenVPN --> VPN Gate 日本家宽出口 (全自动轮换)
-#  用法: root 下 bash install-singbox-vpngate-sg.sh
+#  自主版一键安装: sing-box + VPN Gate 家宽隧道 (不依赖悉尼)
+#  架构: 设备 --vless+Reality(8443/tcp) 或 tuic(2443/udp)
+#  本机 OpenVPN --> VPN Gate 日本家宽出口 (全自动轮换)
 #  覆盖变量: VLESS_PORT=xxxx TUIC_PORT=xxxx
-#  本脚本零内嵌凭据 (所有密钥运行时生成) → 可放公开仓库
+#  本脚本零内嵌凭据 (所有密钥运行时生成) 
+#  作者：孤海独舟
 # ============================================================
 set -euo pipefail
 export PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
